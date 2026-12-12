@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nuqta-project-request-portal
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GOOGLE_DRIVE_FOLDER_ID
+        value: 18FVEPvWU108Yj6KMrRpVJkr7BLtvEQxd
+      - key: GOOGLE_CLIENT_EMAIL
+        sync: false
+      - key: GOOGLE_PRIVATE_KEY
+        sync: false

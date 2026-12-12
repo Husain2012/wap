@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="أرسل تفاصيل مشروعك الرقمي، وسيقوم فريقنا بدراسة الفكرة والتواصل معك.">
+  <title>ابدأ مشروعك الرقمي | نقطة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="نقطة، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>نقطة<span class="brand-dot">.</span></span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false">☾</button>
+        <a class="header-link" href="#request-form">ابدأ طلبك <span aria-hidden="true">←</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> من الفكرة إلى الإطلاق</div>
+          <h1>مشروعك القادم<br><span>يبدأ من هنا.</span></h1>
+          <p>شاركنا فكرتك، ودعنا نحوّلها إلى تجربة رقمية تصنع فرقاً. أخبرنا بما تحتاجه وسنعود إليك بخطوة واضحة.</p>
+          <div class="hero-points">
+            <div><span class="point-icon">✓</span> دراسة أولية بلا التزام</div>
+            <div><span class="point-icon">✓</span> تواصل مباشر مع فريقنا</div>
+          </div>
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-spark">✳</div>
+        </div>
+        <div class="hero-aside" aria-label="خطوات العمل">
+          <div class="aside-label">كيف نبدأ؟</div>
+          <div class="step"><span class="step-number">01</span><div><strong>أخبرنا عن فكرتك</strong><small>بعض التفاصيل تصنع بداية رائعة</small></div></div>
+          <div class="step-line"></div>
+          <div class="step"><span class="step-number">02</span><div><strong>نراجع احتياجك</strong><small>نحدد النطاق والفرص المناسبة</small></div></div>
+          <div class="step-line"></div>
+          <div class="step"><span class="step-number">03</span><div><strong>نعود إليك بخطة</strong><small>خطوات واضحة تناسب طموحك</small></div></div>
+          <div class="aside-decoration" aria-hidden="true">↗</div>
+        </div>
+      </section>
+
+      <section class="form-section" id="request-form">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">نموذج طلب مشروع</span>
+            <h2>خلّنا نسمع فكرتك</h2>
+            <p>املأ التفاصيل التالية، وسيتواصل معك فريقنا لمناقشة الخطوة القادمة.</p>
+          </div>
+          <div class="secure-note"><span aria-hidden="true">◈</span> بياناتك محفوظة بسرية</div>
+        </div>
+
+        <form id="project-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fullName">الاسم الكامل <span>*</span></label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="مثال: أحمد محمد" maxlength="120" required>
+              <small class="field-error" data-error-for="fullName"></small>
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني <span>*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="254" required dir="ltr">
+              <small class="field-error" data-error-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="phone">رقم الواتساب أو الهاتف <span>*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+966 5X XXX XXXX" maxlength="40" required dir="ltr">
+              <small class="field-error" data-error-for="phone"></small>
+            </div>
+            <div class="field">
+              <label for="projectType">نوع المشروع <span>*</span></label>
+              <select id="projectType" name="projectType" required>
+                <option value="" selected disabled>اختر نوع المشروع</option>
+                <option value="website">موقع إلكتروني</option>
+                <option value="mobile_app">تطبيق هاتف</option>
+                <option value="both">موقع وتطبيق</option>
+                <option value="other">أخرى</option>
+              </select>
+              <small class="field-error" data-error-for="projectType"></small>
+            </div>
+            <div class="field full-width">
+              <label for="projectTitle">اسم المشروع أو الفكرة <span>*</span></label>
+              <input id="projectTitle" name="projectTitle" type="text" placeholder="ما الاسم الذي نطلقه على فكرتك؟" maxlength="160" required>
+              <small class="field-error" data-error-for="projectTitle"></small>
+            </div>
+            <div class="field full-width">
+              <label for="description">تفاصيل الفكرة والمميزات المطلوبة <span>*</span></label>
+              <textarea id="description" name="description" rows="6" minlength="20" maxlength="10000" placeholder="صف فكرتك، من سيستخدمها، وما أهم المميزات التي تتخيلها..." required></textarea>
+              <div class="field-foot"><small class="field-error" data-error-for="description"></small><small class="char-count"><span id="description-count">0</span> / 10000</small></div>
+            </div>
+            <div class="field">
+              <label for="budget">الميزانية المتوقعة</label>
+              <select id="budget" name="budget">
+                <option value="">اختر نطاقاً تقريبياً</option>
+                <option value="under_500">أقل من 500 دولار</option>
+                <option value="500_1500">500 – 1,500 دولار</option>
+                <option value="1500_5000">1,500 – 5,000 دولار</option>
+                <option value="over_5000">أكثر من 5,000 دولار</option>
+                <option value="undecided">لم أحدد الميزانية بعد</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timeline">المدة الزمنية المتوقعة</label>
+              <select id="timeline" name="timeline">
+                <option value="">اختر المدة المناسبة</option>
+                <option value="under_month">أقل من شهر</option>
+                <option value="1_3_months">من شهر إلى 3 أشهر</option>
+                <option value="3_6_months">من 3 إلى 6 أشهر</option>
+                <option value="over_6_months">أكثر من 6 أشهر</option>
+                <option value="undecided">مرنة / لم أحدد بعد</option>
+              </select>
+            </div>
+            <div class="field full-width">
+              <label for="notes">روابط مشابهة أو ملاحظات إضافية <span class="optional">(اختياري)</span></label>
+              <textarea id="notes" name="notes" rows="3" maxlength="3000" placeholder="أضف روابط لمشاريع مشابهة أو أي شيء آخر تحب أن نعرفه..."></textarea>
+            </div>
+          </div>
+          <div class="form-bottom">
+            <p><span aria-hidden="true">*</span> الحقول المطلوبة</p>
+            <button class="submit-button" id="submit-button" type="submit">
+              <span class="button-label">أرسل تفاصيل المشروع <span aria-hidden="true">←</span></span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="form-message" id="form-message" role="alert" aria-live="polite" hidden></div>
+        </form>
+
+        <div class="success-card" id="success-card" role="status" aria-live="polite" hidden>
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <div>
+            <h3>وصلنا طلبك، شكراً لثقتك!</h3>
+            <p id="success-message">سنراجع التفاصيل ونتواصل معك قريباً.</p>
+            <div class="reference-row">رقم مرجع الطلب <strong id="request-reference" dir="ltr"></strong></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>نقطة<span class="brand-dot">.</span></span></a>
+      <span>نصنع تجارب رقمية تستحق أن تُرى.</span>
+      <span class="copyright">© <span id="year"></span> نقطة</span>
+    </footer>
+  </div>
+</body>
+</html>
