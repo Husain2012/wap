@@ -159,13 +159,12 @@ function pdfHtml(request, requestId, timestamp) {
 </html>`;
 }
 
-function getDriveClient() {
-  const clientEmail = process.env.GOOGLE_CLIENT_EMAIL;
-  const privateKey = process.env.GOOGLE_PRIVATE_KEY;
-  const folderId = process.env.GOOGLE_DRIVE_FOLDER_ID;
-  if (!clientEmail || !privateKey || !folderId) {
-    throw new Error('إعدادات Google Drive غير مكتملة. تحقق من متغيرات البيئة.');
-  }
+const clientEmail = process.env.GOOGLE_CLIENT_EMAIL;
+const privateKey = process.env.GOOGLE_PRIVATE_KEY;
+const folderId = process.env.GOOGLE_DRIVE_FOLDER_ID;
+if (!clientEmail || !privateKey || !folderId) {
+  throw new Error('إعدادات Google Drive غير مكتملة. تحقق من متغيرات البيئة.');
+}
 
   const auth = new google.auth.GoogleAuth({
     credentials: {
