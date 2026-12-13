@@ -28,11 +28,10 @@ description.addEventListener('input', () => {
   descriptionCount.textContent = description.value.length;
 });
 
-function setFieldError(name, message) {
-  const input = form.elements.namedItem(name);
-  const error = document.querySelector(`[data-error-for="${name}"]`);
-  input.setAttribute('aria-invalid', message ? 'true' : 'false');
-  error.textContent = message;
+function setFieldError(fieldName, message) {
+  const errorEl = document.querySelector(`[data-error-for="${fieldName}"]`) || document.getElementById(`${fieldName}-error`);
+  if (!errorEl) return;
+  errorEl.textContent = message || '';
 }
 
 function validateForm() {
