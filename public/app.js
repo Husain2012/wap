@@ -81,7 +81,7 @@ form.addEventListener('submit', async (event) => {
   submitButton.classList.add('is-loading');
   try {
     const payload = Object.fromEntries(new FormData(form).entries());
-    const response = await fetch('/api/submit-request', {
+    const response = await fetch('18FVEPvWU108Yj6KMrRpVJkr7BLtvEQxd', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
