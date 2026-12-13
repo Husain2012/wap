@@ -29,9 +29,11 @@ description.addEventListener('input', () => {
 });
 
 function setFieldError(fieldName, message) {
-  const errorEl = document.querySelector(`[data-error-for="${fieldName}"]`) || document.getElementById(`${fieldName}-error`);
-  if (!errorEl) return;
-  errorEl.textContent = message || '';
+  const el =
+    document.getElementById(`${fieldName}-error`) ||
+    document.querySelector(`[data-error-for="${fieldName}"]`);
+  if (!el) return;
+  el.textContent = message || '';
 }
 
 function validateForm() {
